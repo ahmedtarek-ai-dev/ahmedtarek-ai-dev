@@ -71,7 +71,7 @@
 
 Python email client from **Computer Networks (Fall 2025)**: SMTP sending (STARTTLS 587 / implicit TLS 465), IMAP fetching of the latest message (SSL 993 / STARTTLS 143), a local TCP notification server with `ACK`, Ethereal test accounts, auto-check with push notifications, and a modern CustomTkinter GUI with a live execution pipeline and animated client → TLS → server flow. Includes Wireshark captures, a full technical report, and measured SMTP/IMAP/TCP performance.
 
-🤝 Built as a team with **Youssef Reda Hashim** ([@Youssefreda112](https://github.com/Youssefreda112)) and **Ziad Mohamed** — a shared course project, no individual task split.
+🤝 Built as a team with **Youssef Reda Hashim** ([@Youssefreda112](https://github.com/Youssefreda112)) and **Ziad Mohamed** ([@zeyadelabd53-crypto](https://github.com/zeyadelabd53-crypto)) — a shared course project, no individual task split.
 
 ---
 
