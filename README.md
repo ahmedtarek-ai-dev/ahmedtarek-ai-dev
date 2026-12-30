@@ -10,6 +10,7 @@
 ## About Me
 
 - 🎓 **AI & Data Science student** with **HCIA-AI certification**, trained at the **National Telecommunication Institute (NTI)**.
+- 🌐 **Faculty of Computing and Data Science, Alexandria University** — Computer Networks coursework: SMTP/IMAP clients, TCP servers, TLS, and Wireshark packet & performance analysis.
 - 🧠 Hands-on with **Deep Learning, Computer Vision, NLP, and Large Language Models**.
 - 🛠️ I like carrying ideas through the whole pipeline: data → model → evaluation → working demo.
 - 🌱 Always learning and refining how I build, evaluate, and present AI systems.
@@ -34,6 +35,16 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </p>
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Computer%20Networks-0F172A?style=for-the-badge&logo=wireshark&logoColor=white" alt="Computer Networks"/>
+  <img src="https://img.shields.io/badge/SMTP%20%2F%20IMAP-7C5CFF?style=for-the-badge" alt="SMTP/IMAP"/>
+  <img src="https://img.shields.io/badge/TCP-%230B1220?style=for-the-badge" alt="TCP"/>
+  <img src="https://img.shields.io/badge/TLS%2FSSL-374151?style=for-the-badge" alt="TLS/SSL"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A1?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/CustomTkinter-7C5CFF?style=for-the-badge" alt="CustomTkinter"/>
+  <img src="https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge" alt="Tkinter"/>
+</p>
+
 ---
 
 ## What I Work On
@@ -44,6 +55,23 @@
 | **Computer Vision** | Image classification, detection and visual recognition |
 | **LLMs & NLP** | Prompt-based evaluation and practical vision-language workflows |
 | **Data Analysis** | EDA, feature engineering and clear visual storytelling |
+| **Computer Networks** | SMTP/IMAP email client (STARTTLS & implicit TLS), local TCP notification server, end-to-end Wireshark capture and performance analysis |
+
+---
+
+## ⭐ Featured Project — MailDesk
+
+<p align="center">
+  <a href="https://github.com/ahmedtarek-ai-dev/maildesk-email-client">
+    <img src="https://raw.githubusercontent.com/ahmedtarek-ai-dev/maildesk-email-client/main/assets/screenshots/maildesk-compose-dark.png" alt="MailDesk GUI" width="100%"/>
+  </a>
+</p>
+
+**[MailDesk — SMTP/IMAP Email Client](https://github.com/ahmedtarek-ai-dev/maildesk-email-client)** · [▶ Watch the demo video](https://github.com/ahmedtarek-ai-dev/maildesk-email-client/blob/main/assets/maildesk-gui-demo.mp4)
+
+Python email client from **Computer Networks (Fall 2025)**: SMTP sending (STARTTLS 587 / implicit TLS 465), IMAP fetching of the latest message (SSL 993 / STARTTLS 143), a local TCP notification server with `ACK`, Ethereal test accounts, auto-check with push notifications, and a modern CustomTkinter GUI with a live execution pipeline and animated client → TLS → server flow. Includes Wireshark captures, a full technical report, and measured SMTP/IMAP/TCP performance.
+
+🤝 Built as a team with **Youssef Reda Hashim** ([@Youssefreda112](https://github.com/Youssefreda112)) and **Ziad Mohamed** — a shared course project, no individual task split.
 
 ---
 
